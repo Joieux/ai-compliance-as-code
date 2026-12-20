@@ -1,0 +1,5 @@
+[
+  {"id":"AI-101","field":"model_version","severity":"high","max_age_hours":24,"framework_reference":"NIST AI RMF MANAGE 4.1"},
+  {"id":"AI-102","field":"human_review","severity":"high","max_age_hours":24,"framework_reference":"NIST AI RMF GOVERN 3.2"},
+  {"id":"AI-103","field":"retention_days","severity":"medium","max_age_hours":48,"framework_reference":"NIST AI RMF MAP 1.6"}
+]

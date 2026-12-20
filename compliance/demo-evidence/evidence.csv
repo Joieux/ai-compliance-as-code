@@ -1,0 +1,7 @@
+system,control,owner,severity,framework_reference,status,reason,expected,observed,captured_at
+claims-assistant,AI-101,Claims AI Lead,high,NIST AI RMF MANAGE 4.1,FAIL,drift from approved baseline,claims-3,claims-4,2026-12-19T23:00:00Z
+claims-assistant,AI-102,Claims AI Lead,high,NIST AI RMF GOVERN 3.2,PASS,matches approved baseline,True,True,2026-12-19T23:00:00Z
+claims-assistant,AI-103,Claims AI Lead,medium,NIST AI RMF MAP 1.6,PASS,matches approved baseline,30,30,2026-12-19T23:00:00Z
+service-assistant,AI-101,Service AI Lead,high,NIST AI RMF MANAGE 4.1,UNKNOWN,receipt is stale or future-dated,service-1,service-1,2026-12-16T23:00:00Z
+service-assistant,AI-102,Service AI Lead,high,NIST AI RMF GOVERN 3.2,UNKNOWN,receipt is stale or future-dated,True,True,2026-12-16T23:00:00Z
+service-assistant,AI-103,Service AI Lead,medium,NIST AI RMF MAP 1.6,UNKNOWN,receipt is stale or future-dated,14,14,2026-12-16T23:00:00Z

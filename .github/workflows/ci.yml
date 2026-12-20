@@ -1,0 +1,21 @@
+name: Portfolio checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  assurance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Run monitor tests
+        run: python3 -m unittest discover -s compliance -v
+      - name: Verify known cloud drift
+        run: |
+          mkdir -p out/cloud
+          python3 compliance/cloud/normalize.py compliance/cloud/export.json > out/cloud/observed.json
+          code=0
+          python3 compliance/monitor.py --controls compliance/cloud/controls.json --inventory compliance/cloud/inventory.json --observed out/cloud/observed.json --as-of 2026-12-20T12:00:00Z --out out/cloud || code=$?
+          test "$code" -eq 2
+          cat out/cloud/summary.md >> "$GITHUB_STEP_SUMMARY"

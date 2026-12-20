@@ -1,0 +1,9 @@
+{
+  "support-agent-prod": {
+    "captured_at":"2026-12-20T11:00:00Z",
+    "trail_status":{"IsLogging":true},
+    "trail":{"IsMultiRegionTrail":true},
+    "iam_config_evaluation":{"ComplianceType":"NON_COMPLIANT"},
+    "bucket_encryption":{"ServerSideEncryptionConfiguration":{"Rules":[{"ApplyServerSideEncryptionByDefault":{"SSEAlgorithm":"AES256"}}]}}
+  }
+}

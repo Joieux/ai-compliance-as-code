@@ -1,0 +1,4 @@
+{
+  "claims-assistant":{"captured_at":"2026-12-19T23:00:00Z","model_version":"claims-4","human_review":true,"retention_days":30},
+  "service-assistant":{"captured_at":"2026-12-16T23:00:00Z","model_version":"service-1","human_review":true,"retention_days":14}
+}

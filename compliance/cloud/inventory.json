@@ -1,0 +1,3 @@
+{
+  "support-agent-prod":{"owner":"AI Platform","audit_trail_enabled":true,"no_full_admin_policy":true,"kms_default_encryption":true}
+}

@@ -1,0 +1,78 @@
+{
+  "as_of": "2026-12-20T00:00:00+00:00",
+  "mode": "offline snapshots",
+  "results": [
+    {
+      "system": "claims-assistant",
+      "control": "AI-101",
+      "owner": "Claims AI Lead",
+      "severity": "high",
+      "framework_reference": "NIST AI RMF MANAGE 4.1",
+      "status": "FAIL",
+      "reason": "drift from approved baseline",
+      "expected": "claims-3",
+      "observed": "claims-4",
+      "captured_at": "2026-12-19T23:00:00Z"
+    },
+    {
+      "system": "claims-assistant",
+      "control": "AI-102",
+      "owner": "Claims AI Lead",
+      "severity": "high",
+      "framework_reference": "NIST AI RMF GOVERN 3.2",
+      "status": "PASS",
+      "reason": "matches approved baseline",
+      "expected": true,
+      "observed": true,
+      "captured_at": "2026-12-19T23:00:00Z"
+    },
+    {
+      "system": "claims-assistant",
+      "control": "AI-103",
+      "owner": "Claims AI Lead",
+      "severity": "medium",
+      "framework_reference": "NIST AI RMF MAP 1.6",
+      "status": "PASS",
+      "reason": "matches approved baseline",
+      "expected": 30,
+      "observed": 30,
+      "captured_at": "2026-12-19T23:00:00Z"
+    },
+    {
+      "system": "service-assistant",
+      "control": "AI-101",
+      "owner": "Service AI Lead",
+      "severity": "high",
+      "framework_reference": "NIST AI RMF MANAGE 4.1",
+      "status": "UNKNOWN",
+      "reason": "receipt is stale or future-dated",
+      "expected": "service-1",
+      "observed": "service-1",
+      "captured_at": "2026-12-16T23:00:00Z"
+    },
+    {
+      "system": "service-assistant",
+      "control": "AI-102",
+      "owner": "Service AI Lead",
+      "severity": "high",
+      "framework_reference": "NIST AI RMF GOVERN 3.2",
+      "status": "UNKNOWN",
+      "reason": "receipt is stale or future-dated",
+      "expected": true,
+      "observed": true,
+      "captured_at": "2026-12-16T23:00:00Z"
+    },
+    {
+      "system": "service-assistant",
+      "control": "AI-103",
+      "owner": "Service AI Lead",
+      "severity": "medium",
+      "framework_reference": "NIST AI RMF MAP 1.6",
+      "status": "UNKNOWN",
+      "reason": "receipt is stale or future-dated",
+      "expected": 14,
+      "observed": 14,
+      "captured_at": "2026-12-16T23:00:00Z"
+    }
+  ]
+}

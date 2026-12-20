@@ -1,0 +1,4 @@
+system,control,owner,severity,framework_reference,status,reason,expected,observed,captured_at
+support-agent-prod,LOG-01,AI Platform,high,NIST SP 800-53 Rev. 5 AU-12 (partial),PASS,matches approved baseline,True,True,2026-12-20T11:00:00Z
+support-agent-prod,IAM-01,AI Platform,high,NIST SP 800-53 Rev. 5 AC-6 (partial),FAIL,drift from approved baseline,True,False,2026-12-20T11:00:00Z
+support-agent-prod,ENC-01,AI Platform,high,NIST SP 800-53 Rev. 5 SC-28 (partial),FAIL,drift from approved baseline,True,False,2026-12-20T11:00:00Z

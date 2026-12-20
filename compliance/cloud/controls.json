@@ -1,0 +1,5 @@
+[
+ {"id":"LOG-01","field":"audit_trail_enabled","severity":"high","max_age_hours":24,"framework_reference":"NIST SP 800-53 Rev. 5 AU-12 (partial)"},
+ {"id":"IAM-01","field":"no_full_admin_policy","severity":"high","max_age_hours":24,"framework_reference":"NIST SP 800-53 Rev. 5 AC-6 (partial)"},
+ {"id":"ENC-01","field":"kms_default_encryption","severity":"high","max_age_hours":24,"framework_reference":"NIST SP 800-53 Rev. 5 SC-28 (partial)"}
+]

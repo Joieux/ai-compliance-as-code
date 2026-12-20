@@ -1,0 +1,8 @@
+{
+  "support-agent-prod": {
+    "audit_trail_enabled": true,
+    "captured_at": "2026-12-20T11:00:00Z",
+    "kms_default_encryption": false,
+    "no_full_admin_policy": false
+  }
+}

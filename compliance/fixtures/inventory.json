@@ -1,0 +1,4 @@
+{
+  "claims-assistant":{"owner":"Claims AI Lead","model_version":"claims-3","human_review":true,"retention_days":30},
+  "service-assistant":{"owner":"Service AI Lead","model_version":"service-1","human_review":true,"retention_days":14}
+}
