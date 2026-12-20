@@ -24,12 +24,14 @@ python3 compliance/monitor.py --controls compliance/cloud/controls.json --invent
 
 The demo is intentionally noncompliant (exit 2): two drift findings and one pass. See [sample cloud evidence](sample-cloud-evidence/) and [control narratives](CONTROL-NARRATIVES.md). The AI deployment drift and stale-data demo has sample output under [compliance/demo-evidence](compliance/demo-evidence/).
 
-## Portfolio scope
+## Scope and limitations
 
-AI-assisted portfolio prototype for a fictional enterprise AI service. Uses synthetic data and is not a production implementation, audit opinion or certification.
+This reference implementation uses synthetic data for demonstration and testing. Development was AI-assisted. It is not a production deployment, audit opinion, or certification.
 
-## Related portfolio projects
+## Related projects
 
-- [Policy as code for AI production releases](https://github.com/Joieux/ai-policy-as-code)
-- [Continuous control monitoring and evidence](https://github.com/Joieux/ai-compliance-as-code)
+- [AI release policy gate](https://github.com/Joieux/ai-policy-as-code)
+- [Continuous AI control monitoring](https://github.com/Joieux/ai-compliance-as-code)
 - [Evidence-to-remediation workflow](https://github.com/Joieux/ai-grc-remediation-engine)
+- [AI risk registry and RACI matrix](https://github.com/Joieux/ai-risk-registry)
+- [AI risk assessment matrix generator](https://github.com/Joieux/ai-risk-matrix-generator)
