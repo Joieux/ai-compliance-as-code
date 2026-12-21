@@ -26,7 +26,7 @@ The demo is intentionally noncompliant (exit 2): two drift findings and one pass
 
 ## Scope and limitations
 
-This reference implementation uses synthetic data for demonstration and testing. Development was AI-assisted. It is not a production deployment, audit opinion, or certification.
+This reference implementation uses synthetic data for demonstration and testing. It is not a production deployment, audit opinion, or certification.
 
 ## Related projects
 
