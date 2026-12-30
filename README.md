@@ -1,6 +1,10 @@
 # Continuous AI Control Monitoring
 A portable, standard-library Python demo of detective controls. It compares synthetic AI deployment receipts with an approved inventory; it never queries or changes live systems.
 
+## Visual Preview
+
+![Continuous AI and Cloud Control Monitoring snapshot showing drift failures and pass status](docs/screenshots/monitoring-preview.svg)
+
 ## Run the demonstration
 From the repository root, using Python 3.11 or newer:
 ```sh
