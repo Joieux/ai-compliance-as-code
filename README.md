@@ -1,4 +1,7 @@
 # Continuous AI Control Monitoring
+
+[![Portfolio checks](https://github.com/Joieux/ai-compliance-as-code/actions/workflows/ci.yml/badge.svg)](https://github.com/Joieux/ai-compliance-as-code/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-155142.svg)](LICENSE)
 A portable, standard-library Python demo of detective controls. It compares synthetic AI deployment receipts with an approved inventory; it never queries or changes live systems.
 
 ## Visual Preview
